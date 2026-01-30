@@ -1,4 +1,5 @@
 {
+
     'name': 'Odoo 17 Remove Data',
     'version': '17.0.1.0.2',
     'author': 'Odoo Mates, Sunpop.cn',
